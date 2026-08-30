@@ -1,0 +1,6 @@
+{
+  "name": "CapCut",
+  "description": "Professional all-in-one video editor with multi-track timeline, speed curves, auto captions, keyframe animations, smart cutout, visual effects, filters, trending templates, and 4K export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
